@@ -1,0 +1,27 @@
+# Виртуальное окружение Python
+venv/
+.env
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# База данных
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
